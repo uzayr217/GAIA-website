@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GAIA — Global Action for Impact & Awareness: environmental issues, solutions and public action.">
+  <meta name="keywords" content="GAIA, environment, recycling, forests, seas, deserts, mountains, climate">
+  <meta name="author" content="Uzayr Munawar">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Required identifiers -->
+  <meta name="author" content="GAIA Project">
+  <meta name="keywords" content="environment, recycling, sustainability, climate, ecosystems, oceans, forests, deserts, mountains, biodiversity">
+  <meta property="og:title" content="GAIA — Global Environmental Action">
+  <meta property="og:description" content="Highlights urgent environmental threats and practical actions for the public, companies and governments.">
+
+  <title>About | GAIA</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <a href="index.html"><img src="images/logo.png" alt="GAIA Logo"></a>
+    </div>
+
+    <nav class="nav" role="navigation">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="forests.html">Forests</a></li>
+        <li><a href="seas.html">Seas</a></li>
+        <li><a href="deserts.html">Deserts</a></li>
+        <li><a href="mountains.html">Mountains</a></li>
+        <li><a href="recycling.html">Recycling</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="menu-toggle">☰</button>
+  </div>
+</header>
+
+<main class="content">
+
+<section class="section narrow">
+
+  <p>GAIA is a multimedia initiative spotlighting urgent environmental risks and promoting solutions for individuals, companies, and governments.</p>
+
+  <h2>Mission</h2>
+  <ul class="checklist">
+    <li>Raise awareness with credible, accessible content</li>
+    <li>Mobilize the public through practical actions</li>
+    <li>Support policy and corporate change through evidence and advocacy</li>
+  </ul>
+
+  <h2>Senior Team</h2>
+
+  <div class="grid three">
+    <figure class="profile">
+      <img src="images/team_1.jpg" alt="Portrait of team lead">
+      <figcaption><strong>Alex Morgan</strong><br><span>Executive Director</span></figcaption>
+    </figure>
+
+    <figure class="profile">
+      <img src="images/team_2.jpg" alt="Portrait of operations lead">
+      <figcaption><strong>Riley Chen</strong><br><span>Head of Operations</span></figcaption>
+    </figure>
+
+    <figure class="profile">
+      <img src="images/team_3.jpg" alt="Portrait of science lead">
+      <figcaption><strong>Samir Patel</strong><br><span>Science & Policy</span></figcaption>
+    </figure>
+  </div>
+
+  <h2>Volunteers</h2>
+
+  <!-- FIXED LAYOUT -->
+  <div class="grid volunteers">
+    <img src="images/vol_1.jpg" alt="Volunteer cleaning riverbank">
+    <img src="images/vol_2.jpg" alt="Children cleaning up plastic near river">
+
+    <div class="volunteers-text">
+      <p>
+        Volunteers play a huge role in keeping our environment clean by collecting,
+        sorting, and recycling waste from local rivers, parks, and neighborhoods.
+        They work together to separate plastics, paper, and metals so these materials
+        can be reused instead of ending up in landfills. Their efforts help reduce
+        pollution and inspire others in the community to take action and protect
+        our planet.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+
+    <div>
+      <h3>About GAIA</h3>
+      <p>Highlighting urgent environmental issues and promoting solutions for people, companies, and governments.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="forests.html">Forests</a></li>
+        <li><a href="seas.html">Seas</a></li>
+        <li><a href="deserts.html">Deserts</a></li>
+        <li><a href="mountains.html">Mountains</a></li>
+        <li><a href="recycling.html">Recycling</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Follow</h3>
+      <div class="socials">
+        <a aria-label="GAIA on X" href="#" target="_blank" rel="noopener">X</a>
+        <a href="https://www.youtube.com/@GAIAprojectEdu" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="small muted" class="small muted footer-center">
+    © 2025 GAIA — Global Action for Impact & Awareness.
+  </p>
+</footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const toggle = document.querySelector('.nav-toggle');
+    const navList = document.querySelector('.nav ul');
+    if (toggle && navList) {
+      toggle.addEventListener('click', function() {
+        navList.classList.toggle('show');
+      });
+    }
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="GAIA — Global Action for Impact & Awareness: environmental issues, solutions and public action.">
+<meta name="keywords" content="GAIA, environment, recycling, forests, seas, deserts, mountains, climate">
+<meta name="author" content="Uzayr Munawar">
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Required identifiers -->
+<meta name="author" content="GAIA Project">
+<meta name="keywords" content="environment, recycling, sustainability, climate, ecosystems, oceans, forests, deserts, mountains, biodiversity">
+<meta property="og:title" content="GAIA — Global Environmental Action">
+<meta property="og:description" content="Highlights urgent environmental threats and practical actions for the public, companies and governments.">
+
+<title>Forests | GAIA</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<script defer src="script.js"></script>
+</head>
+
+<body>
+
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <a href="index.html"><img src="images/logo.png" alt="GAIA Logo"></a>
+    </div>
+
+    <nav class="nav" role="navigation">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="forests.html">Forests</a></li>
+        <li><a href="seas.html">Seas</a></li>
+        <li><a href="deserts.html">Deserts</a></li>
+        <li><a href="mountains.html">Mountains</a></li>
+        <li><a href="recycling.html">Recycling</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="menu-toggle">☰</button>
+  </div>
+</header>
+
+
+<main class="content">
+
+<section class="section">
+
+  <p>Forests store carbon, regulate rainfall, and support most terrestrial species. Yet deforestation and fires threaten their resilience.</p>
+
+  <div class="grid two">
+
+    <article class="card">
+      <img src="images/forests_2.jpg" alt="Sunlight through forest">
+      <div class="card-body">
+        <h2>Key Threats</h2>
+        <ul>
+          <li>Deforestation for agriculture and logging</li>
+          <li>Wildfires and drought intensified by climate change</li>
+          <li>Habitat fragmentation and illegal mining</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/forests_1.jpg" alt="Forest restoration">
+      <div class="card-body">
+        <h2>What You Can Do</h2>
+        <ul class="checklist">
+          <li>Support certified products (FSC)</li>
+          <li>Donate or volunteer in restoration projects</li>
+          <li>Reduce meat and paper waste</li>
+        </ul>
+      </div>
+    </article>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+
+    <div>
+      <h3>About GAIA</h3>
+      <p>Highlighting urgent environmental issues and promoting solutions for people, companies, and governments.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="forests.html">Forests</a></li>
+        <li><a href="seas.html">Seas</a></li>
+        <li><a href="deserts.html">Deserts</a></li>
+        <li><a href="mountains.html">Mountains</a></li>
+        <li><a href="recycling.html">Recycling</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Follow</h3>
+      <div class="socials">
+        <a aria-label="GAIA on X" href="#" target="_blank" rel="noopener">X</a>
+        <a href="https://www.youtube.com/@GAIAprojectEdu" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="small muted" class="small muted footer-center">
+    © 2025 GAIA — Global Action for Impact & Awareness.
+  </p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const toggle = document.querySelector('.nav-toggle');
+  const navList = document.querySelector('.nav ul');
+  if (toggle && navList) {
+    toggle.addEventListener('click', function() {
+      navList.classList.toggle('show');
+    });
+  }
+});
+</script>
+
+</body>
+</html>

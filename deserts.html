@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Deserts | GAIA</title>
+
+  <!-- Basic Info -->
+  <meta name="description" content="GAIA — Global environmental awareness and action." />
+  <meta name="keywords" content="deserts, environment, climate change, ecosystems, drought, biodiversity" />
+  <meta name="author" content="Uzayr Munawar" />
+
+  <!-- Social Sharing -->
+  <meta property="og:title" content="GAIA — Global Environmental Action" />
+  <meta property="og:description" content="Highlights urgent environmental threats and practical actions for the public, companies and governments." />
+
+  <!-- Styles + Script -->
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+  <!-- Header -->
+  
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <a href="index.html"><img src="images/logo.png" alt="GAIA Logo"></a>
+    </div>
+
+    <nav class="nav" role="navigation">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="forests.html">Forests</a></li>
+        <li><a href="seas.html">Seas</a></li>
+        <li><a href="deserts.html">Deserts</a></li>
+        <li><a href="mountains.html">Mountains</a></li>
+        <li><a href="recycling.html">Recycling</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="menu-toggle">☰</button>
+  </div>
+</header>
+
+
+  <!-- Main Content -->
+  <main class="content">
+    <section class="section">
+
+      <h1>Deserts</h1>
+      <p>Deserts are vital, fragile ecosystems adapted to extremes. They are threatened by desertification, extraction, and heat waves.</p>
+
+      <div class="grid two">
+
+        <article class="card">
+          <img src="images/deserts_1.jpg" alt="Desert dunes" />
+          <div class="card-body">
+            <h2>Key Threats</h2>
+            <ul>
+              <li>Land degradation and desertification</li>
+              <li>Unsustainable water extraction</li>
+              <li>Heat stress on species and people</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/deserts_2.jpg" alt="Solar panels in arid region" />
+          <div class="card-body">
+            <h2>Actions</h2>
+            <ul class="checklist">
+              <li>Conserve water and support efficient tech</li>
+              <li>Back science-led land restoration</li>
+              <li>Advocate climate mitigation</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+
+      <div>
+        <h3>About GAIA</h3>
+        <p>Highlighting urgent environmental issues and promoting solutions for people, companies, and governments.</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="forests.html">Forests</a></li>
+          <li><a href="seas.html">Seas</a></li>
+          <li><a href="deserts.html">Deserts</a></li>
+          <li><a href="mountains.html">Mountains</a></li>
+          <li><a href="recycling.html">Recycling</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Follow</h3>
+        <div class="socials">
+          <a href="#" aria-label="GAIA on X">X</a>
+          <a href="https://www.youtube.com/@GAIAprojectEdu" target="_blank">YouTube</a>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="small muted" class="small muted footer-center-nomargin">
+      © 2025 GAIA — Global Action for Impact & Awareness.
+    </p>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const toggle = document.querySelector(".nav-toggle");
+      const menu = document.querySelector(".nav ul");
+
+      toggle.addEventListener("click", () => {
+        menu.classList.toggle("show");
+      });
+    });
+  </script>
+
+</body>
+</html>
